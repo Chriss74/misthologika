@@ -1,0 +1,2 @@
+const HISTORY=[];
+const NEWS=[];
